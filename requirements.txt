@@ -2,15 +2,15 @@
 pytorch==1.7.0
 torchvision==0.8.1
 cudatoolkit==10.1
-numpy==1.19.2
+numpy==1.22.0
 scipy==1.5.2
-pillow==8.0.1
-tqdm==4.50.2
-pytorch-lightning==1.2.5
+pillow==12.2.0
+tqdm==4.66.3
+pytorch-lightning==2.4.0
 efficientnet-pytorch==0.7.0
 fvcore==0.1.2.post20201122
 # The following packages are installed via pip and specified as such in the original environment file
 nuscenes-devkit==1.1.0
 lyft-dataset-sdk==0.0.8
-opencv-python==4.5.1.48
+opencv-python==4.8.1.78
 moviepy==1.0.3
